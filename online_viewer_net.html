@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sozinho</title>
+
+<style>
+
+body{
+    background:#000;
+    color:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:center;
+    padding:50px;
+}
+
+.track{
+    font-size:28px;
+    margin:20px 0;
+    filter:blur(8px);
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.track.revealed{
+    filter:blur(0px);
+}
+
+.footer{
+    margin-top:80px;
+    opacity:0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="track">INTRO SOZINHO</div>
+<div class="track">O QUE EU QUISER</div>
+<div class="track">ATÉ O AMANHÃ</div>
+<div class="track">JACK E ROSE</div>
+<div class="track">FÓRMULA SECRETA Ft. CCILIANO E GUTASSO</div>
+<div class="track">PING PONG Ft. LT RICH</div>
+<div class="track">DOIS LADOS Ft. SUHJOY</div>
+<div class="track">SOL E LUA</div>
+<div class="track">SOS</div>
+<div class="track">VET</div>
+<div class="track">TEMPO DE IR Ft. GUTASSO</div>
+<div class="track">UNDER ONE</div>
+<div class="track">PLANO</div>
+<div class="track">MEU ESTILO</div>
+
+<div class="footer">@Agate081
+Sozinho</div>
+
+<script>
+
+const tracks = document.querySelectorAll(".track");
+
+tracks.forEach(track=>{
+    track.addEventListener("click", ()=>{
+        track.classList.toggle("revealed");
+    });
+});
+
+</script>
+
+</body>
+</html>
